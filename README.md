@@ -53,6 +53,7 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 * [rgraph](http://www.rgraph.net/) - 2D/3D javascript charts with google sheets import capabilites.
 * [sigma.js](https://github.com/jacomyal/sigma.js) - Graphs / Network diagram library built with canvas.
 * [Smoothie Charts](https://github.com/joewalnes/smoothie) - JavaScript charts for realtime streaming data.
+* [StockSharp JS Trading Charts](https://github.com/StockSharp/JS-Charts) - JavaScript/TypeScript canvas trading charts with bid/ask footprint, volume profile, TPO, and on-chart order editing. Licensed under the StockSharp EULA.
 * [TauCharts](https://www.taucharts.com/) - Unique syntax that lets the developer describe the data using DSL. Has the ability to create facets.
 * [μPlot](https://github.com/leeoniya/uPlot) - A small (< 25 KB min), fast chart for time series, lines, areas, ohlc & bars.
 * [uvCharts](https://github.com/imaginea/uvCharts) - JavaScript Charting library built using d3.js
