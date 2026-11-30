@@ -29,6 +29,7 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 * [Highcharts](http://www.highcharts.com/) - A series of charting libraries for a variety of uses. Can be compatible back to IE6.
 * [JSCharting](https://JSCharting.com/) - Integrated suite of charting libraries with traditional charts types plus maps, stock, Gantt, grid and org charts in one package.
 * [Kendo UI](https://www.telerik.com/kendo-ui) - Premium charting library with native UI components available for Angular, React, and Vue.
+* [RevoGrid Charts](https://github.com/revolist/charts) - Interactive JavaScript charts for reports and dashboards, with zoom, annotations, and export. Commercial with a [30-day trial](https://rv-grid.com/trial).
 * [ZingChart](http://www.zingchart.com) - Built to render large data sets other libraries can't handle. Super customizable styling and new features added often. Everything in one modular library.
 
 ## Free and Open Source Libraries
@@ -42,6 +43,7 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 * [D3.js](https://d3js.org/) - Allows the user to manipulate documents based on data to render charts in SVG.
 * [dc.js](https://dc-js.github.io/dc.js/) - D3 Library with [crossfilter](http://square.github.io/crossfilter/) support
 * [DXcharts Lite](https://github.com/devexperts/dxcharts-lite) - Canvas-based financial charting library with 11+ chart types and 100+ technical indicators.
+* [Depth](https://github.com/rekurt/depth) - Framework-agnostic canvas charts for cumulative order-book depth.
 * [dygraphs](https://github.com/danvk/dygraphs) - Interactive zoomable time series charts.
 * [ECharts](https://github.com/ecomfe/echarts) - A powerful charting and visualization library for browser.
 * [EJSChart](https://github.com/EmpriseCorporation/EJSCharts) - enterprise ready charting library.
@@ -51,6 +53,7 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 * [Plotly](https://github.com/plotly/plotly.js) - Built on top of d3 and stack.gl, allowing users to create basic charts and SVG maps.
 * [Plottable](https://github.com/palantir/plottable) - Library with OOP style syntax to build charts.
 * [QuickChart](https://github.com/typpo/quickchart) - Web API that renders static chart images.
+* [Quotelinks Stock Charts](https://github.com/quotelinks/stock-charts) - Zero-dependency SVG stock charts (analyst targets, ratings, price, dividends, EPS) rendered from your JSON.
 * [rgraph](http://www.rgraph.net/) - 2D/3D javascript charts with google sheets import capabilites.
 * [sigma.js](https://github.com/jacomyal/sigma.js) - Graphs / Network diagram library built with canvas.
 * [Smoothie Charts](https://github.com/joewalnes/smoothie) - JavaScript charts for realtime streaming data.
@@ -83,6 +86,7 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 * [lit-line](https://github.com/apinet/lit-line) - {fast, small, interactive, fully responsive} Line Chart web component build on top of lit-html.
 
 ### React
+* [ChartslibraryUI](https://github.com/chartslibraryui/chartslibraryui) - Dashboard-ready React chart components (line, bar, waterfall, cohort heatmap, funnel and more) with one consistent style, each a single dependency-free TypeScript file added with the shadcn CLI.
 * [nivo](https://github.com/plouc/nivo) - React components to easily build dataviz apps, built on top of D3.
 * [react-vis](https://github.com/uber/react-vis) - a composable visualization system by Uber
 * [vx](https://vx-demo.now.sh/) collection of reusable low-level visualization components, on top of d3
