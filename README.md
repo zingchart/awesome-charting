@@ -82,6 +82,7 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 * [lit-line](https://github.com/apinet/lit-line) - {fast, small, interactive, fully responsive} Line Chart web component build on top of lit-html.
 
 ### React
+* [ChartslibraryUI](https://github.com/chartslibraryui/chartslibraryui) - Dashboard-ready React chart components (line, bar, waterfall, cohort heatmap, funnel and more) with one consistent style, each a single dependency-free TypeScript file added with the shadcn CLI.
 * [nivo](https://github.com/plouc/nivo) - React components to easily build dataviz apps, built on top of D3.
 * [react-vis](https://github.com/uber/react-vis) - a composable visualization system by Uber
 * [vx](https://vx-demo.now.sh/) collection of reusable low-level visualization components, on top of d3
