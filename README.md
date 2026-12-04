@@ -30,6 +30,7 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 * [JSCharting](https://JSCharting.com/) - Integrated suite of charting libraries with traditional charts types plus maps, stock, Gantt, grid and org charts in one package.
 * [Kendo UI](https://www.telerik.com/kendo-ui) - Premium charting library with native UI components available for Angular, React, and Vue.
 * [RevoGrid Charts](https://github.com/revolist/charts) - Interactive JavaScript charts for reports and dashboards, with zoom, annotations, and export. Commercial with a [30-day trial](https://rv-grid.com/trial).
+* [Syncfusion Charts](https://www.syncfusion.com/chart-sdk) - Charts for web, mobile and desktop with zooming and panning, tooltips, crosshair, trendlines, technical indicators and export.
 * [ZingChart](http://www.zingchart.com) - Built to render large data sets other libraries can't handle. Super customizable styling and new features added often. Everything in one modular library.
 
 ## Free and Open Source Libraries
