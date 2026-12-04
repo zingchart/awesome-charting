@@ -29,7 +29,7 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 * [Highcharts](http://www.highcharts.com/) - A series of charting libraries for a variety of uses. Can be compatible back to IE6.
 * [JSCharting](https://JSCharting.com/) - Integrated suite of charting libraries with traditional charts types plus maps, stock, Gantt, grid and org charts in one package.
 * [Kendo UI](https://www.telerik.com/kendo-ui) - Premium charting library with native UI components available for Angular, React, and Vue.
-* [Syncfusion Charts](https://www.syncfusion.com/javascript-ui-controls/js-charts) - 55+ chart types for JavaScript, Angular, React and Vue; free for small teams under the Community License.
+* [Syncfusion Charts](https://www.syncfusion.com/chart-sdk) - Charts for web, mobile and desktop with zooming and panning, tooltips, crosshair, trendlines, technical indicators and export.
 * [ZingChart](http://www.zingchart.com) - Built to render large data sets other libraries can't handle. Super customizable styling and new features added often. Everything in one modular library.
 
 ## Free and Open Source Libraries
