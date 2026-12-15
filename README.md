@@ -40,6 +40,7 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 * [Charts.css](https://chartscss.org/) - CSS data visualization framework.
 * [Chartist](https://gionkunz.github.io/chartist-js/) - Simple, lightweight chart library that uses SVG to render the chart, and CSS to style it.
 * [Chartkick](https://github.com/ankane/chartkick) - JavaScript charts with one line of Ruby.
+* [Chartreuse](https://github.com/n3n-labs/chartreuse) - 215 animated chart types built on D3, grouped by the data they show and installed as source code.
 * [D3.js](https://d3js.org/) - Allows the user to manipulate documents based on data to render charts in SVG.
 * [dc.js](https://dc-js.github.io/dc.js/) - D3 Library with [crossfilter](http://square.github.io/crossfilter/) support
 * [Depth](https://github.com/rekurt/depth) - Framework-agnostic canvas charts for cumulative order-book depth.
