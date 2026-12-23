@@ -102,6 +102,7 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 * [Evergreen Data](http://stephanieevergreen.com) - Information and opinions on presenting data more effectively.
 * [Flowing Data](http://flowingdata.com) - A resource on maps, visualizations, stats, and design by Nathan Yau, formerly of the New York Times.
 * [Junk Charts](http://junkcharts.typepad.com) - Dataviz critic (and Columbia professor) Kaiser Fung breaks down data visualizations to identify what is wrong and recommends ways to make them better.
+* [Paired Dot Plots in Base R](https://maestrogtm.com/linkedin-ad-format-study/r/) - Compare two shares across groups and sort the pairs by their gap using a downloadable dataset and R script.
 * [The Functional Art](http://www.thefunctionalart.com) - Noted data visualization author and professor Aberto Cairo's blog on dataviz trends and best practices.
 * [Visualizing Data](http://www.visualisingdata.com) - Dataviz consultant Andy Kirk compiles examples, resources, and reference materials on the subject of charting and visualization.
 * [Well Formed Data](http://well-formed-data.net/archives/1210/little-boxes) - Thought pieces on information visualization and design by Moritz Stefaner previously of the World Economic Forum.
