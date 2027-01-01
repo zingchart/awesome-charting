@@ -86,6 +86,7 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 
 ### React
 * [ChartslibraryUI](https://github.com/chartslibraryui/chartslibraryui) - Dashboard-ready React chart components (line, bar, waterfall, cohort heatmap, funnel and more) with one consistent style, each a single dependency-free TypeScript file added with the shadcn CLI.
+* [Matchstick Primitives](https://github.com/matchstick-trading/primitives) - Parts for trading screens: candlestick and volume charts, order-book views, a trade tape and a price ladder. Apache-2.0, developer preview.
 * [nivo](https://github.com/plouc/nivo) - React components to easily build dataviz apps, built on top of D3.
 * [react-vis](https://github.com/uber/react-vis) - a composable visualization system by Uber
 * [vx](https://vx-demo.now.sh/) collection of reusable low-level visualization components, on top of d3
